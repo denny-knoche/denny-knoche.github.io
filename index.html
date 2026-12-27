@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Denny Knoche – Cosmology</title>
-<meta name="description" content="Independent research in cosmology by Denny Knoche.">
+<meta name="description" content="Independent research in cosmology by Denny Knoche. Preprint, code and data on dark energy from a finite reservoir.">
 <link rel="canonical" href="https://cosmology.denny-knoche.de/">
 <style>
 :root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b70;--line:#e4e2dc;--accent:#2b4a7a}
@@ -24,7 +24,9 @@ a:hover{border-bottom-color:var(--accent)}
 .status{color:var(--muted);font-size:.9rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1.25rem;margin:0}
 dt{color:var(--muted);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;padding-top:.1rem}
-dd{margin:0}
+sub{line-height:0}
+dd{margin:0;overflow-wrap:anywhere}
+@media (max-width:30rem){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:.8rem}}
 footer{margin-top:5rem;padding-bottom:3rem;border-top:1px solid var(--line);padding-top:1rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85rem;color:var(--muted)}
 footer a{color:var(--muted)}
 footer span+span::before{content:" · "}
@@ -42,8 +44,15 @@ footer span+span::before{content:" · "}
 
 <h2>Research</h2>
 <div class="project">
-<p class="title">A dark-energy model and its Bayesian comparison with supernova, BAO and CMB data</p>
-<p class="status">Manuscript in preparation. The preprint, code and data will be linked here once published.</p>
+<p class="title">Dark Energy from a Finite Reservoir: A One-Parameter Closed-Form Thawing Model Confronted with Planck, DESI DR2 and Supernovae</p>
+<p class="status">Preprint, December 2026. Not peer-reviewed.</p>
+<p>The paper treats dark energy as energy that flows into our spacetime from a finite reservoir outside it. This gives a closed-form equation of state with a single free parameter, the fraction of the reservoir used up today. The model makes a clear prediction: <em>w</em> stays above −1 at all observable redshifts, and a confirmed crossing of <em>w</em> = −1 would exclude it. Tested with Planck, DESI DR2 and three supernova samples, the support for the model depends on the supernovae: 3.1σ (one-sided) over a cosmological constant with the original DES-Y5 calibration, at most 2.0σ with the other samples, and none without supernovae. The two-parameter description (<em>w</em><sub>0</sub>, <em>w</em><sub>a</sub>), which allows such a crossing, fits the data better.</p>
+<dl>
+<dt>Paper</dt><dd><a href="https://doi.org/10.5281/zenodo.25693251">doi.org/10.5281/zenodo.25693251</a><br><span class="status">PDF and LaTeX source</span></dd>
+<dt>Code and data</dt><dd><a href="https://doi.org/10.5281/zenodo.25693788">doi.org/10.5281/zenodo.25693788</a><br><span class="status">Code, MCMC chains and results</span></dd>
+<dt>Cite as</dt><dd>Knoche, D. (2026). <em>Dark Energy from a Finite Reservoir: A One-Parameter Closed-Form Thawing Model Confronted with Planck, DESI DR2 and Supernovae</em> (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25693251</dd>
+</dl>
+<p class="status">The use of AI tools is described in the paper. Comments and questions are welcome by e-mail.</p>
 </div>
 
 <h2>Contact</h2>
